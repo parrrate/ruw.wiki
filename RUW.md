@@ -1,1 +1,1 @@
-![ruw](https://github.com/parrrate/ruw/assets/12258572/a119cf0a-1344-4faf-b650-66a40e097472)
+![ruw](https://github.com/parrrate/ruw/assets/12258572/b67822e4-6679-43e4-b50e-374473e057c0)
